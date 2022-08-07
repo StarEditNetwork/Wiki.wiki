@@ -1,1 +1,4 @@
-Test sidebar that's always present
+Knowledge base
+
+* EUD
+* Mapping
