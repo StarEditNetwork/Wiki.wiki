@@ -5,7 +5,7 @@ I changed the drawing functions of archon energy to see what each would do. I ha
 ![reqCnRR](https://user-images.githubusercontent.com/83734893/183308221-19aba7db-0972-44f1-88ca-9de0cdbe6fab.jpg)
 
 
-|id|Enum Name|DatEdit Description|Farty1billion Description|
+|id|Ripped Enum Name|DatEdit Description|Farty1billion Description|
 |--|---------|-------------------|-------------------------|
 |0|RLE_NORMAL|Normal Draw|normal|
 |1||Unk 1|doesn't draw hallucination|
