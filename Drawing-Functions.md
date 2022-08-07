@@ -7,7 +7,7 @@ I changed the drawing functions of archon energy to see what each would do. I ha
 
 |id|Enum Name|DatEdit Description|Farty1billion Description|
 |--|---------|-------------------|-------------------------|
-|0||Normal Draw|normal|
+|0|RLE_NORMAL|Normal Draw|normal|
 |1||Unk 1|doesn't draw hallucination|
 |2||Enemy Unit Cloaking (+Spell)|non-vision cloaking|
 |3||Own Unit Cloaking (+Spell)|non-vision cloaked|
@@ -19,8 +19,8 @@ I changed the drawing functions of archon energy to see what each would do. I ha
 |9||Use Remapping|uses remapping|
 |10|RLE_SHADOW|Shadow/FoW (dark.pcx)|shadow|
 |11|RLE_HPFLOATDRAW|Unk 11|HP bar|
-|12||Warp Flash (Crash on Staredit)|warp flash|
-|13||Don't Mirror Frames|selection circle remapping|
+|12|RLE_TEXTURE|Warp Flash (Crash on Staredit)|warp flash|
+|13|RLE_SELECTDRAW|Don't Mirror Frames|selection circle remapping|
 |14|RLE_PLAYER_SIDE|Unk 14|draw original player color (used for flags -- player color stored in draw data)|
 |15||Hide Graphics|draw update rect|
 |16||Hallucinated|hallucination|
