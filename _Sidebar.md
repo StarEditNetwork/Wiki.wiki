@@ -2,5 +2,5 @@ Knowledge base
 
 * EUD
   * Introduction
-  * EUD Tutorials
-  * EUD References 
+  * [EUD Tutorials](/Wiki/wiki/EUD-Tutorials)
+  * [EUD References](/Wiki/wiki/EUD-References)
