@@ -2,5 +2,5 @@ Knowledge base
 
 * EUD
   * Introduction
-  * [EUD Tutorials](/Wiki/wiki/EUD-Tutorials)
-  * [EUD References](/Wiki/wiki/EUD-References)
+  * [EUD Tutorials](/StarEditNetwork/Wiki/wiki/EUD-Tutorials)
+  * [EUD References](/StarEditNetwork/Wiki/wiki/EUD-References)
