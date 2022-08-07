@@ -26,24 +26,24 @@ DatEdit Descriptions:
 * 17: Warp Flash
 
 Farty1billion Descriptions:
-* 0 - normal
-* 1 - doesn't draw hallucination
-* 2 - non-vision cloaking
-* 3 - non-vision cloaked
-* 4 - non-vision uncloaking
-* 5 - vision cloaking
-* 6 - vision cloaked
-* 7 - vision uncloaking
-* 8 - EMP
-* 9 - uses remapping
-* 10 - shadow
-* 11 - HP bar
-* 12 - warp flash
-* 13 - selection circle remapping
-* 14 - draw original player color (used for flags -- player color stored in draw data)
-* 15 - draw update rect
-* 16 - hallucination
-* 17 - warp flash
+* 0: normal
+* 1: doesn't draw hallucination
+* 2: non-vision cloaking
+* 3: non-vision cloaked
+* 4: non-vision uncloaking
+* 5: vision cloaking
+* 6: vision cloaked
+* 7: vision uncloaking
+* 8: EMP
+* 9: uses remapping
+* 10: shadow
+* 11: HP bar
+* 12: warp flash
+* 13: selection circle remapping
+* 14: draw original player color (used for flags -- player color stored in draw data)
+* 15: draw update rect
+* 16: hallucination
+* 17: warp flash
 
 
 * 8: For some reason it will duplicate the archon beings. They do not shoot 2 beams.
