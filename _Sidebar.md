@@ -1,4 +1,6 @@
 Knowledge base
 
 * EUD
-* Mapping
+ * Introduction
+ * EUD Tutorials
+ * EUD References 
