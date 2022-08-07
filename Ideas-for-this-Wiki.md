@@ -1,0 +1,1 @@
+Organized based on the way SC memory is structured so as you familiarize yourself with the wiki you are also familiarizing yourself with the structure of SC. -Butch
