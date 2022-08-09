@@ -11,7 +11,7 @@ Calculates `a = -a`. Same as [Bitwise NOT](#bitwise-not) but with a +1.
 |:-|
 |Masked MemoryAddr(ADDRESS, Add, 0xffffffff, 0xaaaaaaaa);|
 |Masked MemoryAddr(ADDRESS, Add, 0xffffffff, 0x55555555);|
-|Masked MemoryAddr(ADDRESS, Add, 1, 0xffffffff);|
+|Masked MemoryAddr(ADDRESS, Add, 1, 0xffffffff, 0xffffffff);|
 
 ### Bitwise NOT
 Calculates `a = ~a`. Costs only two actions to perform a bitwise NOT in-place.
