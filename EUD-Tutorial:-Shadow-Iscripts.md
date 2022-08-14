@@ -1,7 +1,9 @@
 Originally from EUD Documentation thread on staredit.net by Sayoka
 
 ![VwnOyxO](https://user-images.githubusercontent.com/83734893/184557884-07b203c4-f515-439d-91e2-9ffcef609b49.jpg)
+
 https://user-images.githubusercontent.com/83734893/184557903-9ab451a8-ff5a-412c-b99f-ae28bd6e96c8.mp4
+
 https://user-images.githubusercontent.com/83734893/184557904-82b3297a-65e4-4932-89fb-975ff7cd470d.mp4
 
 You can add additional images to units by changing the iscripts of their shadows. This will only work if the iscript you use creates an image. Iscripts will point directly to the GRP file which we can not edit.
