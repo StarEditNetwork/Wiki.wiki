@@ -1,3 +1,5 @@
+# Part 1:
+
 Originally from EUD Documentation thread on staredit.net by Sayoka
 
 https://user-images.githubusercontent.com/83734893/183540447-2433b59f-9364-4e17-a91f-decf7df589c4.mp4
@@ -38,3 +40,13 @@ Because the walk animations of Goliath turrets are weird, Siege turrets lack mov
 Normally a unit has to stop to attack however we can bypass this by changing the unit AI. Note that the Goliath turret can't turn 360 degrees like the tank.
 
 1. Datedit>Unit>AI Actions>Attack Unit. Change 'Attack (Subunit)' to 'Attack (Building)'.
+
+# Part 2:
+
+https://user-images.githubusercontent.com/83734893/184557826-49a61cd2-2a3f-4a25-87bd-1498ba423f45.mp4
+
+You can make any unit into a subunit by changing its flags.
+
+Datedit>Unit>Advanced. Check Subunit, remove Full-Auto Attack for the unit you want to be a subunit.
+Datedit>Unit>AI Actions. You may want to change the behavior of the subunit as they will attack while the base unit is moving.
+Datedit>Unit>Advanced. Select the unit you want to hold the subunit (e.g. Goliath) and choose the subunit through the Subunit1 field. Subunit2 doesn't do anything.
